@@ -1,10 +1,10 @@
 # ResolveAI
 
-**AI-powered customer support ticket resolver** — classifies tickets, retrieves grounded context from help docs, drafts a response, and knows when _not_ to answer.
+**AI-powered customer support ticket resolver** — classifies tickets, retrieves grounded context from help docs, drafts a response, and knows when *not* to answer.
 
 ## Why this project
 
-Most fresher GenAI projects stop at "LLM classifies a ticket" or "RAG answers a question." TicketSense adds the piece that's missing from almost all of them: a **confidence/escalation check**. If retrieval similarity or classification confidence is low, the system flags the ticket as "needs human review" instead of generating a response it can't actually ground — because a wrong auto-reply to a customer is worse than no reply at all. That's the core design decision this project is built around.
+Most fresher GenAI projects stop at "LLM classifies a ticket" or "RAG answers a question." ResolveAI adds the piece that's missing from almost all of them: a **confidence/escalation check**. If retrieval similarity or classification confidence is low, the system flags the ticket as "needs human review" instead of generating a response it can't actually ground — because a wrong auto-reply to a customer is worse than no reply at all. That's the core design decision this project is built around.
 
 ## What it does
 
@@ -18,14 +18,14 @@ Most fresher GenAI projects stop at "LLM classifies a ticket" or "RAG answers a 
 
 ## Tech stack
 
-| Component     | Choice                            | Why                                                                                      |
-| ------------- | --------------------------------- | ---------------------------------------------------------------------------------------- |
-| LLM           | Groq / Gemini (provider-agnostic) | Free tier; swappable if one hits rate limits mid-run                                     |
-| Embeddings    | `sentence-transformers`           | Local, free, no API calls for retrieval                                                  |
-| Vector DB     | Chroma                            | File-persisted, zero infra                                                               |
-| Storage       | SQLite                            | Simple, no server needed for this scale                                                  |
-| Frontend      | Streamlit                         | Fast to build, standard for GenAI demos                                                  |
-| Orchestration | Raw API calls, no LangChain       | Built directly to understand RAG/classification internals rather than abstract them away |
+| Component | Choice | Why |
+|---|---|---|
+| LLM | Groq / Gemini (provider-agnostic) | Free tier; swappable if one hits rate limits mid-run |
+| Embeddings | `sentence-transformers` | Local, free, no API calls for retrieval |
+| Vector DB | Chroma | File-persisted, zero infra |
+| Storage | SQLite | Simple, no server needed for this scale |
+| Frontend | Streamlit | Fast to build, standard for GenAI demos |
+| Orchestration | Raw API calls, no LangChain | Built directly to understand RAG/classification internals rather than abstract them away |
 
 ## Design decisions
 
@@ -51,7 +51,7 @@ Most fresher GenAI projects stop at "LLM classifies a ticket" or "RAG answers a 
 
 ```bash
 git clone <repo-url>
-cd ticketsense
+cd resolveai
 python -m venv venv && source venv/bin/activate
 pip install -r requirements.txt
 cp .env.example .env  # add your GROQ_API_KEY and GEMINI_API_KEY
@@ -59,4 +59,4 @@ cp .env.example .env  # add your GROQ_API_KEY and GEMINI_API_KEY
 
 ## Status
 
-Actively under development.
+Actively under development — Day 1 of a 1–2 week build.
