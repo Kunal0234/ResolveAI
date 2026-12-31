@@ -1,23 +1,58 @@
 
-import time
-import random
+from tenacity import (
+    retry,
+    wait_exponential,
+    stop_after_attempt,
+    retry_if_exception_type
+)
 from groq import RateLimitError
+from src.config import groq_client,gemini_client
+
+@retry(
+    wait=wait_exponential(multiplier=1, min=1, max=8),
+    stop=stop_after_attempt(4),
+    retry=retry_if_exception_type(RateLimitError),
+    reraise=True
+)
+def call_with_retry(api_call):
+    return api_call()
 
 
-def call_with_retry(api_call, max_retries=3):
+def call_llm(prompt, provider="groq",response_format=None):
 
-    for attempt in range(max_retries + 1):
+    if provider == "groq":
+        response = call_with_retry(
+            lambda: groq_client.chat.completions.create(
+                model="openai/gpt-oss-120b",
+                messages=[
+                    {"role": "user", "content": prompt}
+                ],
+                response_format=response_format
+            )
+        )
+        return response.choices[0].message.content
 
-        try:
-            return api_call()
+    elif provider == "gemini":
 
-        except RateLimitError:
+     response = gemini_client.models.generate_content(
+        model="gemini-3.5-flash-lite",
+        contents=prompt,
+        config={
+            "response_mime_type": "application/json"
+        }
+    )
 
-            if attempt == max_retries:
-                raise
+     return response.text
 
-            wait_time = (2 ** attempt) + random.uniform(0, 0.5)
+    else:
+        raise ValueError(f"Unsupported provider: {provider}")
 
-            print(f"Rate limit reached. Retrying in {wait_time:.2f} seconds...")
+if __name__ == "__main__":
 
-            time.sleep(wait_time)
+    prompt = "Explain RAG in two simple sentences."
+
+    print("Testing Groq:")
+    print(call_llm(prompt, provider="groq"))
+
+    print("\nTesting Gemini:")
+    print(call_llm(prompt, provider="gemini"))

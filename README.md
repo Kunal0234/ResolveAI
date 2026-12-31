@@ -59,4 +59,4 @@ cp .env.example .env  # add your GROQ_API_KEY and GEMINI_API_KEY
 
 ## Status
 
-Actively under development.
+Actively under development. 

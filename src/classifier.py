@@ -1,16 +1,21 @@
-
-import os
-from groq import Groq
-from dotenv import load_dotenv
 import json
-
+from dotenv import load_dotenv
+from src.llm_client import call_llm
+from src.cache import generate_cache_key, get_cache, save_cache
 load_dotenv()
 
-def classify_ticket(ticket_text):
 
-    client = Groq(
-        api_key=os.getenv("GROQ_API_KEY")
-    )
+def classify_ticket(ticket_text, provider="groq"):
+
+    cache_key = generate_cache_key(ticket_text, provider)
+
+    cached_result = get_cache(cache_key)
+
+    if cached_result is not None:
+        print("Cache hit! Returning saved result.")
+        return cached_result
+
+    print("Cache miss! Calling LLM...")
 
     response_format = {
         "type": "json_schema",
@@ -22,15 +27,18 @@ def classify_ticket(ticket_text):
                 "properties": {
                     "category": {
                         "type": "string",
-                        "enum": ["Billing", "Technical", "Account", "Shipping", "Other"]
+                        "enum": [
+                            "Billing", "Technical", "Account",
+                            "Shipping", "Other"
+                        ]
                     },
                     "urgency": {
                         "type": "string",
-                        "enum": ["Low", "Medium", "High", "Critical"]
+                        "enum": [
+                            "Low", "Medium", "High", "Critical"
+                        ]
                     },
-                    "summary": {
-                        "type": "string"
-                    }
+                    "summary": {"type": "string"}
                 },
                 "required": ["category", "urgency", "summary"],
                 "additionalProperties": False
@@ -38,30 +46,45 @@ def classify_ticket(ticket_text):
         }
     }
 
-    chat_completion = client.chat.completions.create(
-        messages=[
-            {
-                "role": "system",
-                "content": "Act as a customer support ticket classifier. Classify the ticket accurately and return the required fields."
-            },
-            {
-                "role": "user",
-                "content": ticket_text
-            }
-        ],
-        model="openai/gpt-oss-120b",
+    prompt = f"""
+    Act as a customer support ticket classifier.
+
+    Classify the following ticket.
+
+    Categories: Billing, Technical, Account, Shipping, Other.
+    Urgency: Low, Medium, High, Critical.
+
+    Return category, urgency and summary.
+
+    Ticket:
+    {ticket_text}
+    """
+
+    result = call_llm(
+        prompt,
+        provider=provider,
         response_format=response_format
     )
 
-    response = json.loads(
-        chat_completion.choices[0].message.content
-    )
+    classification = json.loads(result)
 
-    return response
+    save_cache(cache_key, classification)
+
+    print("Result saved in cache.")
+
+    return classification
 
 
-ticket = "I paid for my subscription but my account still shows the free plan."
+if __name__ == "__main__":
 
-result = classify_ticket(ticket)
+    ticket = "I paid for my subscription but my account still shows the free plan."
 
-print(result)
+    print("Gemini result:")
+    print(classify_ticket(ticket, provider="gemini"))
+
+
+# ticket = "I paid for my subscription but my account still shows the free plan."
+
+# result = classify_ticket(ticket)
+
+# print(result)
