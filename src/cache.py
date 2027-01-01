@@ -1,4 +1,3 @@
-
 import hashlib
 import json
 import os
@@ -6,9 +5,19 @@ import os
 CACHE_FILE = "cache/classifications.json"
 
 
-def generate_cache_key(ticket_text, provider):
-    data = ticket_text + provider
+def generate_cache_key(ticket_text, provider, model):
+
+    data = json.dumps(
+        {
+            "ticket": ticket_text,
+            "provider": provider,
+            "model": model
+        },
+        sort_keys=True
+    )
+
     cache_key = hashlib.sha256(data.encode()).hexdigest()
+
     return cache_key
 
 

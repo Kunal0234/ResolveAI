@@ -1,0 +1,128 @@
+# NovaCart Technical Support and Troubleshooting Policies
+
+## 1. Login Problems
+
+Customers may experience login problems because of incorrect credentials, temporary service issues, or account security restrictions.
+
+Recommended steps:
+
+1. Verify that the registered email address is correct.
+2. Check that Caps Lock is not enabled.
+3. Try resetting the password.
+4. Clear the browser cache or try another browser.
+5. Try logging in again after a few minutes.
+
+If the problem continues, contact NovaCart support with the error message and registered email address.
+
+## 2. Password Reset Problems
+
+Customers can reset their passwords using the Forgot Password option on the login page.
+
+- A password reset link is sent to the registered email address.
+- The reset link expires after 30 minutes.
+- Customers should check their spam or junk folder if the email is missing.
+- Customers can request a new reset link if the previous one has expired.
+
+If the reset email is not received, support should verify the account email address before escalating the issue.
+
+## 3. Website or Application Not Loading
+
+If the NovaCart website or application does not load properly, customers should:
+
+1. Check their internet connection.
+2. Refresh the page or restart the application.
+3. Clear the browser cache.
+4. Update the application to the latest version.
+5. Try accessing NovaCart using another browser or device.
+
+If the issue continues, customers should report the device type, browser or application version, and any displayed error message.
+
+## 4. Application Crashes
+
+An application crash may occur because of outdated software, insufficient device resources, or temporary application errors.
+
+Customers should:
+
+- Restart the application.
+- Check for available application updates.
+- Restart their device.
+- Check whether the problem occurs on another device.
+
+If the application continues to crash, the technical support team should investigate the issue.
+
+## 5. Payment Page Errors
+
+Customers may experience errors during checkout because of network interruptions, payment gateway issues, or browser problems.
+
+Recommended steps:
+
+- Check the internet connection.
+- Refresh the checkout page if no payment has been submitted.
+- Try another supported payment method.
+- Check the payment application's transaction status before attempting another payment.
+
+If money was deducted but the order was not confirmed, follow the billing policy for payment verification.
+
+Customers should not repeatedly retry a transaction without checking its status.
+
+## 6. Features Not Working
+
+If a feature is unavailable or behaves unexpectedly, customers should:
+
+1. Refresh the page or restart the application.
+2. Check whether an application update is available.
+3. Sign out and sign in again.
+4. Try the feature using another supported browser or device.
+
+Customers should report the feature name, steps that caused the problem, and any error message.
+
+## 7. Email and Notification Problems
+
+Customers may not receive order updates, verification emails, or other notifications because of email filtering or notification settings.
+
+They should:
+
+- Check spam and junk folders.
+- Verify their registered email address.
+- Check notification settings in their account.
+- Ensure that the NovaCart application has notification permission enabled.
+
+If notifications are still missing, support should investigate the account notification settings.
+
+## 8. Browser Compatibility
+
+NovaCart recommends using an updated version of a commonly supported browser.
+
+Older browsers may cause problems with checkout, account access, or certain website features.
+
+Customers experiencing browser-related problems should update their browser or try another supported browser.
+
+## 9. Reporting a Technical Issue
+
+When reporting a technical issue, customers should provide:
+
+- Description of the problem
+- Error message, if available
+- Steps to reproduce the issue
+- Device type and operating system
+- Browser or application version
+- Approximate time when the issue occurred
+
+Screenshots may be provided when they help explain the problem.
+
+Customers must never share passwords, OTPs, or payment credentials.
+
+## 10. Technical Support Escalation
+
+Support agents should escalate technical cases when:
+
+- Login problems continue after basic troubleshooting.
+- The application repeatedly crashes.
+- Checkout or payment features are unavailable.
+- Multiple customers report the same technical issue.
+- An important feature is completely inaccessible.
+- The problem cannot be resolved using standard troubleshooting steps.
+
+Agents should include the customer's issue description, troubleshooting steps already attempted, error messages, and relevant technical information.
+
+The technical team will investigate and provide an update when more information is available.

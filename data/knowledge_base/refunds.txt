@@ -1,0 +1,119 @@
+# NovaCart Refund and Return Policies
+
+## 1. Refund Eligibility
+
+Customers may request a refund for eligible purchases when:
+
+- An order is cancelled before shipment.
+- An item arrives damaged or defective.
+- The wrong item is delivered.
+- An order is confirmed as lost during delivery.
+- A duplicate payment is confirmed.
+- A service or subscription payment qualifies under the applicable refund conditions.
+
+Refund eligibility depends on the order status and the reason for the request.
+
+## 2. Refund Request Process
+
+Customers can request a refund through:
+
+**Account → Orders → Select Order → Request Refund**
+
+Customers should provide:
+
+- Order ID
+- Reason for the refund
+- Description of the issue
+- Photos, if the item is damaged or incorrect
+
+If the refund option is unavailable, customers should contact NovaCart support.
+
+## 3. Refund Processing Time
+
+Once a refund is approved:
+
+- NovaCart normally processes the refund within 5–7 business days.
+- The time taken for the amount to appear depends on the customer's bank or payment provider.
+- Customers should check their original payment method for the refund.
+
+Bank processing times may cause additional delays.
+
+## 4. Refund for Cancelled Orders
+
+If an order is cancelled before shipment, the customer may qualify for a full refund.
+
+If the order has already been shipped, cancellation may no longer be available. The customer may need to follow the return process after delivery.
+
+## 5. Damaged or Incorrect Items
+
+Customers who receive damaged, defective, or incorrect items should report the issue within 48 hours of delivery.
+
+They should provide clear photographs of the item and its packaging when possible.
+
+The support team will review the information and determine whether a replacement or refund is appropriate.
+
+## 6. Missing or Lost Orders
+
+If an order is marked as delivered but the customer has not received it, the customer should:
+
+1. Check the delivery address.
+2. Check with household members or building reception.
+3. Contact NovaCart support if the order is still missing.
+
+The support team will investigate the delivery status.
+
+If the order is confirmed as lost, the customer may qualify for a refund or replacement.
+
+## 7. Subscription Refunds
+
+Subscription payments are generally non-refundable after a billing cycle has started.
+
+However, customers may request a review in cases such as:
+
+- Duplicate subscription charges.
+- Unauthorized transactions.
+- Technical issues that prevented access to paid subscription benefits.
+- Incorrect billing.
+
+The billing team reviews these requests individually. Cancellation alone does not guarantee a refund.
+
+## 8. Refund Status
+
+Customers can check their refund status under:
+
+**Account → Orders → Select Order → Refund Status**
+
+Possible statuses include:
+
+- Requested: The refund request has been submitted.
+- Under Review: The support team is checking the request.
+- Approved: The refund has been accepted for processing.
+- Processed: NovaCart has initiated the refund.
+- Rejected: The request did not meet the refund conditions.
+
+If a refund remains pending beyond the expected processing period, customers should contact support with their order ID.
+
+## 9. Refund Not Received
+
+If a refund is marked as processed but the customer has not received the amount:
+
+- Confirm the original payment method.
+- Check the bank statement or payment application.
+- Allow the normal processing period of 5–7 business days after approval.
+- Contact support if the amount is still missing.
+
+The support team may request the refund reference ID to investigate further.
+
+## 10. Refund Escalation Guidelines
+
+Support agents should escalate refund cases when:
+
+- A refund remains unresolved beyond the expected timeline.
+- A customer reports repeated refund failures.
+- Payment records and refund records do not match.
+- A customer disputes a rejected refund.
+- A refund has been approved but no processing confirmation is available.
+
+Agents should collect the order ID, payment reference, refund status, and relevant transaction dates.
+
+Never request passwords, OTPs, CVVs, or full card details.

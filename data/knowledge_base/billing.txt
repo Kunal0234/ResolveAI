@@ -1,0 +1,115 @@
+# NovaCart Billing and Payment Support Policies
+
+## 1. Accepted Payment Methods
+
+NovaCart supports the following payment methods:
+
+- Credit cards
+- Debit cards
+- UPI
+- Net banking
+- Supported digital wallets
+
+The payment options available may vary depending on the customer's region and bank.
+
+If a payment method is unavailable, customers should try another supported method or contact their bank.
+
+## 2. Payment Successful but Order Not Confirmed
+
+Sometimes a payment may be successful at the bank but the NovaCart order page may still show a pending or failed status.
+
+In this situation:
+
+- Customers should wait up to 30 minutes for the payment status to update.
+- Customers should avoid making another payment immediately.
+- If the order is still not confirmed after 30 minutes, they should contact support with the payment reference ID.
+
+If NovaCart receives the payment but cannot confirm the order, the billing team will investigate and arrange a refund if required.
+
+## 3. Failed Payments
+
+A payment may fail because of:
+
+- Incorrect payment details
+- Insufficient bank balance
+- Bank or payment gateway downtime
+- Transaction limits
+- Network interruptions
+
+Customers should check their bank or payment application for the transaction status before trying again.
+
+If money was deducted despite a failed payment, the customer should wait up to 5 business days for an automatic reversal. If the amount is not returned, they should contact support.
+
+## 4. Duplicate Payments
+
+A duplicate payment occurs when a customer is charged more than once for the same order or subscription.
+
+Customers should provide:
+
+- Order ID or subscription ID
+- Payment reference IDs
+- Transaction dates
+- Amount charged
+
+The billing team will investigate duplicate transactions. Confirmed duplicate charges are eligible for a refund, normally processed within 5–7 business days after approval.
+
+## 5. Invoices and Payment Receipts
+
+Customers can view available invoices and payment receipts in their NovaCart account under **Account → Orders → Payment Details**.
+
+If an invoice is missing or contains incorrect information, customers should contact support with the relevant order ID.
+
+Invoice corrections may require additional verification.
+
+## 6. Subscription Billing
+
+NovaCart offers recurring subscription plans with monthly and annual billing options.
+
+- Subscription charges are processed automatically according to the selected billing cycle.
+- Customers can view their current plan and next billing date in the subscription section.
+- Customers receive a confirmation notification after a successful renewal.
+- A failed renewal may temporarily restrict subscription benefits until payment is completed.
+
+## 7. Subscription Cancellation
+
+Customers can cancel their subscriptions from **Account → Subscription → Manage Plan**.
+
+After cancellation:
+
+- Future automatic renewals will stop.
+- Existing subscription benefits remain available until the end of the already-paid billing period.
+- Cancellation does not automatically refund a previous subscription payment.
+
+Customers who cannot access the cancellation option should contact support.
+
+## 8. Unexpected Subscription Charges
+
+If a customer notices an unfamiliar subscription charge, they should first check:
+
+- Their current subscription plan
+- The subscription renewal date
+- Whether another family member or authorized account user made the purchase
+
+If the charge is still unrecognized, the customer should contact the billing team with the transaction details.
+
+The billing team will review the transaction and take appropriate action.
+
+## 9. Payment Security
+
+NovaCart does not ask customers to share their passwords, OTPs, full card numbers, or CVV through customer support.
+
+Customers should only make payments through the official NovaCart checkout page.
+
+Any suspicious payment request should be reported to NovaCart support.
+
+## 10. Billing Support Escalation
+
+Support agents should escalate billing issues when:
+
+- A payment remains unconfirmed after the expected update period.
+- A customer reports an unresolved duplicate charge.
+- A refund has not arrived within the stated processing period.
+- A subscription charge appears unauthorized.
+- Payment records conflict with the customer's order history.
+
+Agents should collect the order ID, transaction reference, date, and amount before escalation. Sensitive payment credentials must never be requested.

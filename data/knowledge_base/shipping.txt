@@ -1,0 +1,126 @@
+# NovaCart Shipping and Delivery Support Policies
+
+## 1. Order Processing
+
+After a customer places an order, NovaCart begins processing it.
+
+- Order confirmation is normally sent through email or an in-app notification.
+- Orders are generally processed within 1–2 business days.
+- Processing may take longer during holidays, promotional sales, or periods of high demand.
+- Customers can check their order status under Account → Orders.
+
+An order that is still being processed may not yet have a tracking number.
+
+## 2. Delivery Time Estimates
+
+Standard delivery normally takes 3–7 business days after an order is shipped.
+
+Delivery times may vary depending on:
+
+- Delivery location
+- Courier availability
+- Weather conditions
+- Public holidays
+- Unexpected transportation delays
+
+The estimated delivery date shown in the customer's order details is the best available estimate.
+
+## 3. Order Tracking
+
+Once an order is shipped, customers can track it through:
+
+**Account → Orders → Select Order → Track Shipment**
+
+The tracking page may show these statuses:
+
+- Processing: The order is being prepared.
+- Shipped: The courier has collected the package.
+- In Transit: The package is moving through the delivery network.
+- Out for Delivery: The courier is attempting delivery.
+- Delivered: The courier has marked the package as delivered.
+
+Tracking information may take up to 24 hours to appear after shipment.
+
+## 4. Delayed Deliveries
+
+A delivery may be delayed because of courier issues, weather, high order volumes, or transportation disruptions.
+
+If an order has passed its estimated delivery date:
+
+1. Check the latest tracking information.
+2. Allow up to 24 hours for a tracking update.
+3. Contact NovaCart support if there is still no progress.
+
+The support team will review the shipment and contact the courier when necessary.
+
+## 5. Failed Delivery Attempts
+
+A delivery attempt may fail because:
+
+- The customer was unavailable.
+- The delivery address was incomplete or incorrect.
+- The courier could not access the delivery location.
+- The customer could not be reached.
+
+Customers should check their tracking page for another delivery attempt or available instructions.
+
+If the address needs correction, customers should contact support as soon as possible. Address changes may not be possible once an order has shipped.
+
+## 6. Order Marked as Delivered but Not Received
+
+If tracking shows Delivered but the customer has not received the package, they should:
+
+1. Check around the delivery location.
+2. Ask household members or building reception.
+3. Confirm that the delivery address is correct.
+4. Contact NovaCart support if the package is still missing.
+
+The support team will investigate the delivery confirmation with the courier.
+
+If the package is confirmed as lost, the customer may qualify for a replacement or refund under the refund policy.
+
+## 7. Incorrect Delivery Address
+
+Customers should verify their delivery address before placing an order.
+
+Before shipment, customers may contact support to request an address correction.
+
+After shipment, address changes depend on the courier's capabilities and may not be possible.
+
+If an order cannot be delivered because of an incorrect address, the support team will review the available options.
+
+## 8. Damaged Packages
+
+Customers should report packages that arrive visibly damaged within 48 hours of delivery.
+
+They should provide:
+
+- Order ID
+- Description of the damage
+- Clear photographs of the package
+- Photographs of the damaged item, if applicable
+
+The support team will review the report and determine whether a replacement or refund is appropriate.
+
+## 9. Missing Items in a Package
+
+If an order arrives with one or more items missing, customers should contact support within 48 hours of delivery.
+
+They should provide the order ID and identify the missing products.
+
+The support team will verify the order and packing information before deciding on a replacement or refund.
+
+## 10. Shipping Support Escalation
+
+Support agents should escalate shipping cases when:
+
+- Tracking has not updated for an extended period.
+- An order is significantly delayed.
+- A package is marked as delivered but cannot be located.
+- The courier confirms a package is lost.
+- A customer repeatedly experiences failed delivery attempts.
+- Delivery records conflict with the customer's report.
+
+Agents should collect the order ID, tracking number, delivery address confirmation, and relevant dates.
+
+Never request passwords, OTPs, or full payment card details.

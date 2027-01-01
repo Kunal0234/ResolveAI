@@ -1,0 +1,106 @@
+# NovaCart — Account Management and Access Policies
+
+## 1. Account Registration
+
+Customers can create a NovaCart account using a valid email address and password.
+
+During registration, customers must provide their name and email address. Each email address can be associated with only one account.
+
+After registration, customers receive an email verification link. They must verify their email address before accessing certain account features.
+
+If a customer does not receive the verification email, they should:
+- Check their spam or junk folder.
+- Confirm that they entered the correct email address.
+- Request another verification email through the login page.
+
+If verification still fails, the customer should contact support.
+
+## 2. Logging Into an Account
+
+Customers can log in using their registered email address and password.
+
+If login fails, customers should:
+1. Confirm that their email address is correct.
+2. Check whether Caps Lock is enabled.
+3. Verify that their internet connection is working.
+4. Try resetting their password if they cannot remember it.
+
+Repeated unsuccessful login attempts may temporarily restrict access for security reasons.
+
+## 3. Password Reset
+
+Customers who forget their passwords can use the Forgot Password option on the login page.
+
+The process is:
+1. Enter the registered email address.
+2. Request a password reset link.
+3. Open the email received from NovaCart.
+4. Follow the reset link.
+5. Create a new password.
+
+Password reset links expire after 30 minutes.
+
+If the customer does not receive the reset email, they should check their spam folder and request a new link.
+
+If the registered email address is inaccessible, the issue must be escalated to human support for account verification.
+
+## 4. Updating Account Information
+
+Customers can update their name and contact information from Account Settings.
+
+Changes to the registered email address require email verification.
+
+Customers cannot directly change account ownership. Ownership-related requests must be reviewed by the support team.
+
+## 5. Account Suspension
+
+NovaCart may temporarily restrict accounts when unusual login activity, suspected unauthorized access, or violations of platform policies are detected.
+
+Customers who believe their accounts were suspended incorrectly should contact support.
+
+The support team must review the account before restoring access. The AI assistant must never promise that a suspended account will automatically be restored.
+
+## 6. Account Security
+
+Customers should never share their passwords or verification codes with anyone.
+
+NovaCart support representatives will never ask customers to disclose their account passwords.
+
+If a customer reports suspicious account activity, the issue should be escalated to human support for security review.
+
+## 7. Account Deletion
+
+Customers can request account deletion through Account Settings or by contacting support.
+
+Before deletion, customers should review any pending orders, refunds, or subscription obligations.
+
+Account deletion requests are reviewed by the support team. The AI assistant must not claim that an account has been deleted unless the deletion process has been confirmed.
+
+## 8. Common Questions
+
+**Q: I cannot log into my account. What should I do?**
+
+A: Check your email address and password. If you have forgotten your password, use the Forgot Password option.
+
+**Q: I did not receive my verification email.**
+
+A: Check your spam folder and request another verification email.
+
+**Q: My account has been suspended. Can you restore it?**
+
+A: Suspended accounts require a review by human support. Please contact the support team.
+
+**Q: Can I change my registered email address?**
+
+A: Yes. You can request an email change through Account Settings, subject to verification.
+
+## 9. Escalation Guidelines
+
+The AI assistant must escalate account-related issues when:
+
+- A customer reports unauthorized account access.
+- Account recovery cannot be completed through the standard process.
+- A customer disputes an account suspension.
+- Account ownership is disputed.
+- A customer requests deletion requiring manual review.
+- The available documentation does not provide a reliable answer.
