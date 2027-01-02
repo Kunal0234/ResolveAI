@@ -9,6 +9,7 @@ load_dotenv()
 # Model configuration
 GROQ_MODEL = "openai/gpt-oss-120b"
 GEMINI_MODEL = "gemini-3.5-flash-lite"
+RETRIEVAL_THRESHOLD = 0.77
 
 # Groq client
 groq_client = Groq(

@@ -1,26 +1,18 @@
-
 import chromadb
 from src.embeddings import generate_embeddings
 
-# Create a persistent ChromaDB client
-chroma_client = chromadb.PersistentClient(
-    path="data/chroma_db"
-)
+chroma_client = chromadb.PersistentClient(path="data/chroma_db")
 
-# Create or get the collection
 collection = chroma_client.get_or_create_collection(
-    name="support_knowledge"
+    name="support_knowledge",
+    metadata={"hnsw:space": "cosine"}
 )
 
 
 def store_chunks(chunks, source, category):
-
     embeddings = generate_embeddings(chunks)
 
-    ids = [
-        f"{source}_{i}"
-        for i in range(len(chunks))
-    ]
+    ids = [f"{source}_{i}" for i in range(len(chunks))]
 
     metadatas = [
         {
@@ -39,16 +31,3 @@ def store_chunks(chunks, source, category):
     )
 
     print(f"Stored {len(chunks)} chunks from {source}")
-
-
-
-if __name__ == "__main__":
-    sample_chunks = [
-        "Refunds are processed within 5 business days.",
-        "Customers can reset their passwords using email.",
-        "Duplicate payments are reviewed by the billing team."
-    ]
-
-    store_chunks(sample_chunks, "test_support.txt")
-
-    print("Total documents stored:", collection.count())

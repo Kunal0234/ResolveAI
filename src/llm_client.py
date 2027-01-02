@@ -49,17 +49,22 @@ def call_llm(
 
     elif provider == "gemini":
 
-        response = gemini_client.models.generate_content(
-            model=GEMINI_MODEL,
-            contents=prompt,
-            config={
+        if response_schema:
+            config = {
                 "response_mime_type": "application/json",
                 "response_schema": response_schema
             }
+        else:
+            config = None
+
+        response = gemini_client.models.generate_content(
+            model=GEMINI_MODEL,
+            contents=prompt,
+            config=config
         )
 
         return response.text
-
+   
     else:
         raise ValueError(f"Unsupported provider: {provider}")
 

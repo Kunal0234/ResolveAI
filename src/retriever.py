@@ -1,8 +1,5 @@
-
 from src.embeddings import generate_embeddings
 from src.vector_store import collection
-
-RETRIEVAL_THRESHOLD = 1.5
 
 
 def retrieve_chunks(query, top_k=3, category=None):
@@ -18,16 +15,13 @@ def retrieve_chunks(query, top_k=3, category=None):
     metadatas = results["metadatas"][0]
     distances = results["distances"][0]
 
-    if not documents or not distances:
-        print("No relevant information found.")
+    if not documents:
+        print("No documents retrieved.")
         return None
 
     best_distance = min(distances)
 
-
-    if best_distance > RETRIEVAL_THRESHOLD:
-        print("No sufficiently relevant information found.")
-        return None
+    print(f"Best cosine distance: {best_distance}")
 
     for i in range(len(documents)):
         print(f"\nResult {i + 1}")
@@ -41,17 +35,17 @@ def retrieve_chunks(query, top_k=3, category=None):
 
 if __name__ == "__main__":
 
-    print("\n--- Relevant: Billing ---")
-    retrieve_chunks("Why was I charged twice?", category="billing")
+    test_queries = [
+        "Why was I charged twice?",
+        "How long does a refund take?",
+        "My package has not arrived.",
+        "Explain Python inheritance.",
+        "Who won yesterday's cricket match?"
+    ]
 
-    print("\n--- Relevant: Refunds ---")
-    retrieve_chunks("How long does a refund take?", category="refunds")
+    for query in test_queries:
+        print(f"\n{'=' * 60}")
+        print(f"QUERY: {query}")
+        print('=' * 60)
 
-    print("\n--- Relevant: Shipping ---")
-    retrieve_chunks("My package has not arrived.")
-
-    print("\n--- Unrelated: Python ---")
-    retrieve_chunks("Explain Python inheritance.")
-
-    print("\n--- Unrelated: Cricket ---")
-    retrieve_chunks("Who won yesterday's cricket match?")
+        retrieve_chunks(query)
